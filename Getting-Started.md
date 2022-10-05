@@ -11,7 +11,6 @@ img: usb
 A blinking LED is the classic first example of embedded development. Fortunately the Muon Pico comes with a built in programmable LED (it is located beside the reset button), that means you can start testing your CircuitPython skills right away. For our proposes the only file we are interested is `code.py`.  You can open this file in a spatialized editor like [Thonny](https://thonny.org/), or your favorite code editor like VS Code. 
 
 ```Python
-"""Example for Pico. Turns on the built-in LED."""
 import board
 import digitalio
 import time
