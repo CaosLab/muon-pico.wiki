@@ -33,6 +33,7 @@ One of the cool things about the Muon Pico is the BLE, better known as Bluetooth
 
 1. adafruit_ble: it has the basic functionality for BLE (advertising, connection, receiving and sending data, etc.)
 2. adafruit_bluefruit_connect: it is an interface for the **Bluefruit LE Connect app** that is available in Android and iOs.
+
 You can download the [libraries here](https://github.com/adafruit/Adafruit_CircuitPython_Bundle), in fact this library bundle comes with many more useful libraries. But for this example we are only using the ones above.
 
 Now you can copy the libraries inside the `lib` folder of your board.
