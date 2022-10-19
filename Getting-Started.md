@@ -1,8 +1,8 @@
 Your Muon Pico comes with CircuitPython pre-installed, that means is incredibly easy to start writing and running your own programs. With Circuitpython it's possible to write and execute python scripts without compiling, simply by editing the `.py` files inside the Muon. 
 
-Note: if for some reason CircuitPython does not work or needs to be updated cheek out the [CircuitPytho]() section.
+Note: if for some reason CircuitPython does not work, or needs to be updated cheek out the [CircuitPython]() section.
 
-When you connect your Muon to your computer via USB, your computer will recognize it as a familiar USB flash drive with a few files and folders inside. Something like this: 
+When you connect your Muon to a computer via USB, your computer will recognize it as a familiar USB flash drive with a few files and folders inside. Something like this: 
 
 ![img usb](https://github.com/CaosLab/muon-pico/blob/main/misc/graphics/GS_usb.png)
 
